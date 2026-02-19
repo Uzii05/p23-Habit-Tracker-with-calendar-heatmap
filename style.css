@@ -1,0 +1,64 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+.container{
+  width:90%;
+  max-width:500px;
+  text-align:center;
+}
+
+.input-box{
+  margin:15px 0;
+}
+
+input{
+  padding:8px;
+  border:none;
+  border-radius:6px;
+}
+
+button{
+  padding:8px 12px;
+  border:none;
+  border-radius:6px;
+  background:#00d4ff;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#00b4d8;
+}
+
+/* CALENDAR */
+.grid{
+  margin-top:15px;
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:5px;
+}
+
+.day{
+  padding:15px;
+  background:#eee;
+  color:black;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.day.active{
+  background:#22c55e;
+  color:white;
+}
